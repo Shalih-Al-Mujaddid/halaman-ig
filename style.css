@@ -28,6 +28,9 @@ body {
     width: 100%;
     margin-top: -6px;
 }
+.img {
+    margin-top: 10px;
+}
 .search {
     float: right;
     border: 1px solid #f0f0f0;
